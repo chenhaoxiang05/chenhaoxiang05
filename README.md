@@ -1,18 +1,18 @@
 # chenhaoxiang05
 
-我写 Windows 和 macOS 桌面工具，也做一些网页。最近在做的两个项目，一个帮我整理书库，一个让我看清 Mac 的功耗。
+我写桌面工具，也做一些网页。最近在做的两个项目，一个帮我整理书库，一个让我看清 Mac 的功耗。
 
-### [LightNovelSelector](https://github.com/chenhaoxiang05/LightNovelSelector)
+## [LightNovelSelector](https://github.com/chenhaoxiang05/LightNovelSelector) · 轻小说整理
 
-整理轻小说时，先预览分类结果，手动修正识别错误，再批量移动文件。整理后可以查看报告，也可以撤销操作。
+先预览每本书会被移到哪里，修正识别有误的系列名，再批量整理。想放回原处时，可以按整理报告撤销。
 
-**Windows · WinUI 3 · Python**　[查看发布版本](https://github.com/chenhaoxiang05/LightNovelSelector/releases)
+[Windows x64 稳定版](https://github.com/chenhaoxiang05/LightNovelSelector/releases/latest) · [macOS 和 Linux 开发版下载说明](https://github.com/chenhaoxiang05/LightNovelSelector#选择桌面版本)
 
-### [MacPowerMonitor](https://github.com/chenhaoxiang05/MacPowerMonitor)
+## [MacPowerMonitor](https://github.com/chenhaoxiang05/MacPowerMonitor) · Mac 功耗监测
 
-在搭载 Apple Silicon 的 Mac 上实时查看功耗，无需使用 `sudo`。
+在菜单栏看整机功耗，打开仪表盘查看 CPU、GPU 的功耗曲线。支持导出 CSV 和 JSON，无需 `sudo`。
 
-**macOS · Swift**　[查看发布版本](https://github.com/chenhaoxiang05/MacPowerMonitor/releases)
+[Apple Silicon 版下载](https://github.com/chenhaoxiang05/MacPowerMonitor/releases/latest) · [界面预览](https://github.com/chenhaoxiang05/MacPowerMonitor#界面预览)
 
 ---
 
